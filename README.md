@@ -14,15 +14,25 @@ Skill para o Claude que sobe anúncios no Meta Ads (Facebook e Instagram), do ar
 
 ## Instalar
 
-**No app do Claude ou em claude.ai:** baixe [`subir-ads-meta.skill`](subir-ads-meta.skill), abra as configurações, vá em Skills e envie o arquivo. Em conta de empresa, o administrador pode precisar liberar.
+### Jeito fácil: peça para o Claude
 
-**No Claude Code:**
+Abra o **Claude Code** (a aba Code do app do Claude ou o terminal) e cole:
 
-```bash
-git clone https://github.com/arthcc/subir-ads-meta.git && mkdir -p ~/.claude/skills && cp -R subir-ads-meta/subir-ads-meta ~/.claude/skills/
+```text
+Instala pra mim a skill deste repositório: https://github.com/arthcc/subir-ads-meta
+
+1. Clone numa pasta temporária e leia o SKILL.md e a pasta references. Me diga em poucas linhas o que ela faz e se viu algo estranho.
+2. Copie a pasta subir-ads-meta para ~/.claude/skills/ (crie se não existir). Se já houver uma versão instalada, me avise antes de substituir.
+3. Confira se o SKILL.md está em ~/.claude/skills/subir-ads-meta/ e apague só a pasta temporária que você criou.
+4. Depois siga o references/configuracao.md para conectar a Meta ao Claude, um passo por vez. O login eu faço na tela da Meta.
+5. No final, liste as contas de anúncios que eu acesso, sem criar nem mudar nada.
 ```
 
-Depois comece uma conversa nova.
+O mesmo prompt serve para atualizar.
+
+### Chat do Claude, sem o Claude Code
+
+Ali o Claude não instala skills sozinho. Baixe [`subir-ads-meta.skill`](subir-ads-meta.skill) e envie nas configurações, em Skills. Em conta de empresa, o administrador pode precisar liberar.
 
 ## Usar
 
@@ -42,4 +52,4 @@ Depois, mande o vídeo ou a imagem e peça:
 
 ## Atualizar
 
-Baixe o `.skill` de novo e envie no lugar do anterior. No Claude Code, rode `git pull` na pasta clonada e copie a pasta `subir-ads-meta` outra vez.
+No Claude Code, cole o prompt de instalação de novo. No chat, baixe o `.skill` atual e envie no lugar do anterior.
